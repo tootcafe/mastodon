@@ -36,6 +36,11 @@ class RobotsController < ActionController::Base # rubocop:disable Rails/Applicat
     Disallow: /media_proxy/
     Disallow: /remote_interaction_helper
     Disallow: /share
+    Disallow: /interact/
+    Disallow: /api/v1/instance/domain_blocks
+    Disallow: /
+    Allow: /@jyasskin/
+    Allow: /@jyasskin$
   TXT
 
   def show
